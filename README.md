@@ -1,6 +1,6 @@
 # TP : Complexité et Structures de Données Abstraites
 
-**Filières :** IISD & IDRS — Semestre 2
+**Filières :** IISD  — Semestre 2
 
 ---
 
